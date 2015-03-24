@@ -1,0 +1,16 @@
+Release notes for version 2.0.0 since release 1.0.1 (in no particular order):
+
+- Added compositional operators (``+``, ``-``, ``*``, ``/``, ``**``, ``%``, ``&`` (min), and ``|`` (max))
+- Moved continuous coordinate system to HoloViews project (now a dependency)
+- Added support for visualizing patterns using HoloViews
+- Added detailed examples to homepage
+- Added Hegde and Van Essen (2007) tutorial
+- Deprecated TwoRectangles, GaussiansCorner, Translator, and OldSweeper patterns
+- Added SpiralGrating, HyperbolicGrating, RadialGrating, ConcentricRing, DenseNoise, SparseNoise patterns
+- Patterns are now multi-channel, providing seamless support for color images
+- Added PatternCoordinator classes to coordinate across separate patterns; still somewhat experimental
+- Minor bugfixes
+- Added minimal_line_thickness option
+- Now compatible with both Python 3 and Python 2.7
+- Numbergen submodule moved to the Param project
+- Added support for time-dependent parameter values, to control randomness precisely
