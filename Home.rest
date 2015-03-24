@@ -4,9 +4,9 @@ Changelog
 
 Release notes for version 2.0.0 since release 1.0.1 (in no particular order):
 
+- Added support for visualizing patterns using HoloViews
 - Added compositional operators (``+``, ``-``, ``*``, ``/``, ``**``, ``%``, ``&`` (min), and ``|`` (max))
 - Moved continuous coordinate system to HoloViews project (now a dependency)
-- Added support for visualizing patterns using HoloViews
 - Added detailed examples to homepage
 - Added Hegde and Van Essen (2007) tutorial
 - Deprecated TwoRectangles, GaussiansCorner, Translator, and OldSweeper patterns
