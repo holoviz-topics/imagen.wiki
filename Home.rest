@@ -2,7 +2,9 @@
 Changelog
 =========
 
-Release notes for version 2.0.0 since release 1.0.1 (in no particular order):
+ImaGen has changed dramatically since the last official release (1.0.1). Many new patterns have been added (Van Essen), other patterns have been deprecated and there is new way of working with ImaGen pattern generators using `HoloViews <https://github.com/ioam/holoviews>`_. 
+
+These major improvements are the reason the ImaGen version has been bumped from ``1.0.1`` to version ``2.0.0``. Key highlights include (in no particular order):
 
 - Added support for visualizing patterns using HoloViews
 - Added compositional operators (``+``, ``-``, ``*``, ``/``, ``**``, ``%``, ``&`` (min), and ``|`` (max))
